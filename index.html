@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14532d">
+<meta name="description" content="Tedesco A1 per Lorena: lavoro a Bolzano, vita in città e viaggi in Austria e Germania. 100 frasi con audio, parole e allenamento numeri.">
+<title>Deutsch A1 – Bolzano</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="head-row">
+    <div>
+      <h1 id="app-title"></h1>
+      <p id="app-sub"></p>
+    </div>
+    <button id="install-btn" hidden></button>
+  </div>
+  <div class="progress-wrap" aria-hidden="true"><div id="progress-bar"></div></div>
+  <p id="progress-text"></p>
+</header>
+
+<main id="view"></main>
+
+<nav id="bottom-nav">
+  <button data-tab="phrases" class="active"><span>💬</span><span class="nav-label"></span></button>
+  <button data-tab="words"><span>🔤</span><span class="nav-label"></span></button>
+  <button data-tab="numbers"><span>🔢</span><span class="nav-label"></span></button>
+  <button data-tab="learned"><span>⭐</span><span class="nav-label"></span></button>
+</nav>
+
+<footer id="version"></footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
