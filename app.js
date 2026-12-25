@@ -23,7 +23,7 @@ let tab = "phrases", openCat = null, openList = null, query = "";
 const view = document.getElementById("view");
 document.getElementById("app-title").textContent = UI.title;
 document.getElementById("app-sub").textContent = UI.sub;
-document.getElementById("version").textContent = "v1 · " + TOTAL + " " + UI.phraseUnit;
+document.getElementById("version").textContent = "v2 · " + TOTAL + " " + UI.phraseUnit;
 const navLabels = document.querySelectorAll("#bottom-nav .nav-label");
 navLabels[0].textContent = UI.phrases;
 navLabels[1].textContent = UI.words;

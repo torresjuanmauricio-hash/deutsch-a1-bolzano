@@ -241,7 +241,11 @@ const WORD_LISTS = [
     ["w → v", "come in Wasser (acqua)", "Wasser"],
     ["v → f", "come in Vater (padre)", "Vater"],
     ["z → ts", "come in Zeit (tempo)", "Zeit"],
-    ["ä ö ü ß", "schön (bello), grün (verde), Straße (strada); ß = ss",
-     "schön. grün. Straße"]
+    ["eu / äu → oi", "come in heute (oggi) e Häuser (case)", "heute. Häuser"],
+    ["ä ö ü", "Käse (formaggio), schön (bello), grün (verde): labbra rotonde per ö e ü",
+     "Käse. schön. grün"],
+    ["ß = ss", "come in Straße (strada)", "Straße"],
+    ["st / sp all'inizio → scht / schp", "come in Straße (strada) e sprechen (parlare)",
+     "Straße. sprechen"]
   ]}
 ];

@@ -17,7 +17,8 @@ muy básico. Interfaz en italiano, frases en alemán.
 - Funciona sin conexión después de la primera carga. El progreso se
   guarda solo en su teléfono.
 
-Versión v1, publicada directamente por decisión de Juan Mauricio
+Versión v2 (v1 publicada directamente; v2 corrige la lista de
+lectura: ä con Käse, ß aparte, eu/äu y st/sp), publicada por decisión de Juan Mauricio
 (2026-12-25). Se pedirá feedback a Lorena tras varios días de uso y
 se corregirá en el mismo enlace (subir la versión de caché en
 `sw.js` con cada cambio).
